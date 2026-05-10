@@ -22,8 +22,5 @@ Thumbs.db
 # Logs
 *.log
 
-# Public (local assets)
-public
-
 # Lock files
-package-lock.json
+# package-lock.json — не игнорируем, нужен для воспроизводимой установки на CI/CD
